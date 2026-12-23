@@ -23,7 +23,7 @@ The stronger local result did not guarantee a win on the ladder. Early heavy-v4 
 
 ## Public ladder status, 23 December 2026
 
-The active heavy-v4 version has a rating of 1072; the active house-starter version has a rating of 843. The bot has recorded 118 controller games across its versions. The public match-history endpoint returned 43 ranked sets in its 100-entry response at this check. The bounty requires at least 100 ranked sets, so the set requirement is still unmet even though the current rating is higher. Recheck the live endpoints before relying on these numbers.
+The active heavy-v4 version has a rating of 1084; the active house-starter version has a rating of 843. Paginating the public match-history endpoint returned 119 unique public ranked sets across three pages, which satisfies the bounty's 100-set requirement. The live bot is therefore above house-starter and has met both public qualification conditions at this check. Recheck the live endpoints before relying on these numbers.
 
 ## Reproduce with Node.js 24
 
